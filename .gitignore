@@ -1,0 +1,24 @@
+# Discos, imágenes y estados de máquinas virtuales
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+*.iso.bz2
+*.ova
+*.ovf
+*.sav
+*.vbox*
+# Secretos y exportaciones locales
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+config.xml
+*.backup
+*.rsc
+# Archivos del sistema
+Thumbs.db
+.DS_Store

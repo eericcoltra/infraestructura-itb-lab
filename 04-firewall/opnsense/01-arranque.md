@@ -1,14 +1,14 @@
-﻿# 01 · Primer arranque de ITB-FW01
+# 01 · Primer arranque de ITB-FW01
 
-**Estado** — Instalador abierto. ZFS aparece resaltado. La instalación continúa en [la segunda parte](02-instalacion-opnsense.md).
+**Estado** — Instalador abierto. ZFS aparece resaltado. La instalación continúa en [la segunda parte](02-instalacion.md).
 
-[Volver al diseño inicial](../README.md)
+[Volver al diseño inicial](../../01-arquitectura/README.md)
 
 ## Objetivo
 
 Arrancar OPNsense 26.7 desde la ISO en VirtualBox y distinguir el medio de instalación del disco donde quedará el sistema.
 
-## Red prevista en el README
+## Red prevista
 
 | Equipo | Conexión | Dirección prevista |
 |---|---|---|
@@ -37,5 +37,3 @@ Ambas interfaces internas pertenecen a 10.10.10.0/24. Para acceder a otras redes
 - [x] Verificar el disco de destino y su capacidad antes de aceptar el borrado.
 - [ ] Completar la instalación, retirar la ISO y comprobar que el sistema arranca desde el disco.
 - [ ] Confirmar la asignación de LAN y WAN y probar la conexión desde ADMIN01.
-
-

@@ -1,4 +1,4 @@
-﻿# 02 · Organización del almacenamiento ZFS
+# 02 · Organización del almacenamiento ZFS
 
 Tras elegir **Install (ZFS)** aparece el menú de configuración. La VM dispone de un único disco virtual de 40 GiB.
 
@@ -19,3 +19,5 @@ Pulsar Espacio para marcar el disco y después Intro en OK.
 ![Aviso final para ada0 con NO seleccionado](img/05-confirmacion.png)
 
 El aviso identifica únicamente `ada0`. Tras revisar el destino, se confirmó el borrado con YES. La instalación está en curso. Queda verificar el arranque desde el disco sin la ISO.
+
+[Anterior · Arranque](01-arranque.md) · [Índice del firewall](../README.md)
