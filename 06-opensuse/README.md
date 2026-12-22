@@ -99,13 +99,22 @@ Después ejecutamos `ip route` para identificar la puerta de enlace. La red `10.
 
 ![Dirección de enp0s3 y ruta predeterminada en ITB-ADMIN01](img/13-ipv4-rutas.png)
 
-*La línea default via 10.10.10.1 identifica la puerta de enlace. Queda comprobar si responde desde la estación.*
+*La línea default via 10.10.10.1 identifica la puerta de enlace.*
+
+## 10. Comprobar la comunicación con OPNsense
+
+Ejecutamos `ping -c4 10.10.10.1` desde ITB-ADMIN01 para comprobar si la interfaz LAN del firewall respondía antes de probar la salida a Internet.
+
+![Cuatro respuestas de la puerta de enlace](img/14-ping-lan.png)
+
+*Recibimos las cuatro respuestas, con un 0 % de pérdida y un tiempo medio de ida y vuelta de 0,261 ms.*
+
+El destino está en la misma subred que la estación. Para comprobar el reenvío de tráfico a través del firewall, la siguiente prueba utilizará una dirección externa.
 
 ## Pruebas pendientes
 
 | Prueba | Método | Resultado esperado |
 |---|---|---|
-| Acceso a la LAN del firewall | `ping -c 4 10.10.10.1` | Cuatro respuestas |
 | Concesión DHCP | Comparar `nmcli device show` con el registro de OPNsense | MAC e IPv4 coincidentes, prefijo /24 y DNS asignado |
 | Administración | Abrir https://10.10.10.1 y contrastar la huella con la consola de ITB-FW01 | Certificado coincidente y panel accesible |
 | Salida IPv4 | `ping -c 4 1.1.1.1` | Cuatro respuestas |
