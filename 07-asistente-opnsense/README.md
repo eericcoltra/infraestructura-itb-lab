@@ -78,6 +78,16 @@ nmcli -g IP4.DOMAIN device show enp0s3
 
 ![NetworkManager muestra itb.internal después de reactivar enp0s3](img/08-dominio.png)
 
-El dominio de búsqueda pasó de `internal` a `itb.internal` sin modificar el servidor. Queda comprobar la resolución de nombres locales.
+El dominio de búsqueda pasó de `internal` a `itb.internal` sin modificar el servidor.
+
+## 10. Resolver el nombre completo del firewall
+
+Desde ITB-ADMIN01 ejecutamos `getent ahostsv4 ITB-FW01.itb.internal` para comprobar qué direcciones IPv4 asocia openSUSE al nombre completo del firewall.
+
+![Direcciones LAN y WAN de ITB-FW01 en la salida de getent](img/09-fqdn.png)
+
+Las dos direcciones coinciden con las [interfaces de OPNsense](../05-lan-dhcp/README.md). La LAN utiliza `10.10.10.1` y la WAN virtual utiliza `10.0.2.15`. Las tres filas de cada IP corresponden a distintos tipos de socket.
+
+Para administrar el firewall desde la LAN seguimos usando `https://10.10.10.1`. La consulta con el nombre completo aún no comprueba si el cliente añade el dominio de búsqueda al nombre corto.
 
 [← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
