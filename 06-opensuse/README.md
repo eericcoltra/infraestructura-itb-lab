@@ -43,9 +43,6 @@ Cambiamos el idioma y el teclado a español. El asistente ofrecía los modos Est
 
 El primer resumen mostró **10.10.10.194** en modo automático. La IP pertenece al rango de la LAN. Dejamos la conexión en automático para poder comprobar la concesión después del arranque. La dirección fija prevista, `10.10.10.10`, sigue pendiente.
 
-
-*Primera IPv4 observada y disco sda de 50 GiB*
-
 ## 4. Preparar el escritorio
 
 El perfil inicial ocupaba 2,14 GiB y no incluía escritorio. Abrimos **Software → Seleccione un escritorio** para poder trabajar con el navegador y la terminal en la misma sesión.
@@ -71,9 +68,6 @@ En **Autenticación** activamos la creación de un usuario administrador. Esta c
 ## 6. Revisar el destino e iniciar la instalación
 
 Comprobamos el nombre **ITB-ADMIN01**, la zona **Europe/Madrid**, KDE Plasma y la cuenta local. Verificamos que el destino era `sda` de 50 GiB, el disco virtual creado en el primer paso.
-
-
-*Resumen definitivo antes de instalar*
 
 Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema y confirmó que la instalación había finalizado.
 
