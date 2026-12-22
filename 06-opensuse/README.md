@@ -1,6 +1,6 @@
 # 06 · Estación de administración con openSUSE
 
-[← Configuración de la LAN y DHCP](../05-lan-dhcp/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
+[← Configuración de la LAN y DHCP](../05-lan-dhcp/README.md) · [Índice](../README.md) · [07 · Asistente de OPNsense →](../07-asistente-opnsense/README.md)
 
 Necesitábamos un equipo dentro de ITB-SERVIDORES para administrar OPNsense desde el navegador y comprobar la red desde el punto de vista de un cliente. Elegimos openSUSE Leap 16.1 con escritorio gráfico y la ISO offline para instalar el sistema sin depender de la salida a Internet que aún teníamos que verificar.
 
@@ -152,7 +152,7 @@ Antes de introducir credenciales, comprobamos que el certificado presentado a IT
 2. En **Más información del sitio → Seguridad** comprobamos que la conexión usaba TLS 1.3 y que el certificado era autofirmado.
 3. En **Ver certificado → Huellas digitales** comparamos los 32 bytes de la huella SHA-256 con los que mostraba la [consola del firewall tras configurar la LAN](../05-lan-dhcp/README.md).
 
-**Resultado.** Las huellas coincidieron por completo. Confirmamos el acceso al formulario HTTPS y la identidad del certificado en esta sesión. Queda iniciar sesión para consultar las concesiones DHCP.
+**Resultado.** Las huellas coincidieron por completo. Confirmamos el acceso al formulario HTTPS y la identidad del certificado en esta sesión. El siguiente paso fue iniciar sesión y revisar los ajustes del firewall.
 
 ## Pruebas pendientes
 
@@ -162,4 +162,4 @@ Antes de introducir credenciales, comprobamos que el certificado presentado a IT
 
 ---
 
-[← Configuración de la LAN y DHCP](../05-lan-dhcp/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
+[← Configuración de la LAN y DHCP](../05-lan-dhcp/README.md) · [Índice](../README.md) · [07 · Asistente de OPNsense →](../07-asistente-opnsense/README.md)
