@@ -55,3 +55,5 @@ getent ahostsv4 ITB-ADMIN01.itb.internal
 ```
 
 ![nslookup y getent coinciden con la reserva DHCP](capturas/despues.png)
+
+[10 · DNS inverso →](../10-dns-inverso/README.md)
