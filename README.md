@@ -3,7 +3,7 @@
 **ASIR · Redes y administración de sistemas**<br>
 Laboratorio personal en VirtualBox para construir una red educativa con equipos virtuales, gestionar sus servicios y comprobar qué tráfico puede cruzar el firewall.
 
-[Arquitectura](01-arquitectura/README.md) · [Máquinas virtuales](02-virtualizacion/README.md) · [Firewall](04-firewall/README.md) · [Historial](CHANGELOG.md)
+[Arquitectura](01-arquitectura/README.md) · [Máquinas virtuales](02-virtualizacion/README.md) · [Redes](03-redes/README.md) · [Firewall](04-firewall/README.md) · [Historial](CHANGELOG.md)
 
 > **ITB-FW01 · OPNsense 26.7 instalado**<br>
 > Tras [corregir la asignación de las interfaces](04-firewall/opnsense/03-interfaces.md), la WAN recibió una IPv4 por DHCP. [Pruebas de IPv4 y DNS superadas desde el firewall](04-firewall/opnsense/04-conectividad.md).
@@ -30,7 +30,7 @@ flowchart LR
 |---|---|---|
 | [01 · Arquitectura](01-arquitectura/README.md) | Topología, direccionamiento y puerta de enlace | Diseño inicial |
 | [02 · Virtualización](02-virtualizacion/README.md) | Configuración de ITB-FW01 e instalación de ITB-ADMIN01 | En curso |
-| 03 · Redes | MikroTik CHR, rutas y VLAN | Previsto |
+| [03 · Redes](03-redes/README.md) | Direccionamiento IPv4, DHCP y pruebas desde la estación | En curso |
 | [04 · Firewall](04-firewall/README.md) | Interfaces, conectividad y [DHCP en la LAN](04-firewall/opnsense/05-lan.md) | En curso |
 | 05 · Servidores | LDAP, Kerberos, DNS, Samba y PXE | Previsto |
 | 06 · Clientes | openSUSE, perfiles y almacenamiento DADES | Previsto |

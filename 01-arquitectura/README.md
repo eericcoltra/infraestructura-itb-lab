@@ -1,6 +1,6 @@
 # 01 · Arquitectura prevista
 
-[Portada](../README.md) · [Virtualización](../02-virtualizacion/README.md)
+[Portada](../README.md) · [03 · Redes](../03-redes/README.md) · [Virtualización](../02-virtualizacion/README.md)
 
 ## Diseño inicial de la red
 
@@ -16,4 +16,4 @@ flowchart LR
 | ITB-FW01 | LAN · red interna ITB-SERVIDORES | 10.10.10.1/24 |
 | ITB-FW01 | WAN · NAT de VirtualBox | Asignada por VirtualBox |
 
-La puerta de enlace de ITB-ADMIN01 es 10.10.10.1.
+La puerta de enlace prevista para ITB-ADMIN01 es 10.10.10.1.

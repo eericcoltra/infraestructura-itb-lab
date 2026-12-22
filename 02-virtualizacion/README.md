@@ -1,6 +1,6 @@
 # 02 · Virtualización
 
-[Portada](../README.md) · [Diseño de red](../01-arquitectura/README.md)
+[Portada](../README.md) · [03 · Redes](../03-redes/README.md) · [Diseño de red](../01-arquitectura/README.md)
 
 ## ITB-FW01 en VirtualBox
 

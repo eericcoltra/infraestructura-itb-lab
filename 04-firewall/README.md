@@ -1,6 +1,6 @@
 # 04 · Firewall
 
-[Portada](../README.md) · [Máquina virtual](../02-virtualizacion/README.md)
+[Portada](../README.md) · [03 · Redes](../03-redes/README.md) · [Máquina virtual](../02-virtualizacion/README.md)
 
 ## OPNsense en ITB-FW01
 
