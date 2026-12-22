@@ -35,5 +35,5 @@ Ambas interfaces internas pertenecen a 10.10.10.0/24. Para acceder a otras redes
 
 - [x] El asistente muestra OPNsense 26.7 y ofrece ZFS y UFS.
 - [x] Verificar el disco de destino y su capacidad antes de aceptar el borrado.
-- [ ] Completar la instalación, retirar la ISO y comprobar que el sistema arranca desde el disco.
-- [ ] Confirmar la asignación de LAN y WAN y probar la conexión desde ADMIN01.
+- [x] Completar la instalación, retirar la ISO y comprobar que el sistema arranca desde el disco.
+- [x] Confirmar la asignación de LAN y WAN.

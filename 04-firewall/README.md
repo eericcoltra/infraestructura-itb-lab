@@ -7,10 +7,11 @@
 | Práctica | Evidencia | Estado |
 |---|---|---|
 | [01 · Arranque desde la ISO](opnsense/01-arranque.md) | El instalador detecta el disco y muestra el menú de OPNsense | Verificado |
-| [02 · Instalación con ZFS](opnsense/02-instalacion.md) | Selección de stripe y revisión del disco de destino | En curso |
+| [02 · Instalación con ZFS](opnsense/02-instalacion.md) | Instalador finalizado y unidad óptica vacía | Verificado |
+| [03 · Diagnóstico de interfaces](opnsense/03-interfaces.md) | WAN en em0 con IPv4 por DHCP y LAN en em1 | Verificado |
+| [04 · Salida IP y DNS](opnsense/04-conectividad.md) | ICMP 4/4 y dos registros A desde el firewall | Verificado |
 
-## Próximas comprobaciones
+## Configuración de la LAN
 
-- [ ] Retirar la ISO tras completar la instalación y arrancar desde el disco.
-- [ ] Identificar las interfaces LAN y WAN.
-- [ ] Verificar el acceso desde ITB-ADMIN01 a la LAN del firewall.
+- [x] [LAN-01 · Configurar la LAN en 10.10.10.1/24](opnsense/05-lan.md).
+- [ ] Verificar el acceso desde ITB-ADMIN01.
