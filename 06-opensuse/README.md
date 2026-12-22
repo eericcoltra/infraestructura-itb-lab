@@ -144,12 +144,21 @@ Después de alcanzar una IP externa, ejecutamos `getent ahostsv4 example.org` pa
 
 Las seis líneas corresponden a **dos direcciones IPv4**. Cada una aparece para tres tipos de socket. Ambas coinciden con los [registros A obtenidos desde OPNsense](../04-conectividad/README.md). La consulta confirma que la estación resuelve el nombre, aunque la salida de `getent` no identifica el servidor DNS utilizado.
 
+## 13. Verificar el certificado del panel de OPNsense
+
+Antes de introducir credenciales, comprobamos que el certificado presentado a ITB-ADMIN01 correspondía al de ITB-FW01.
+
+1. Abrimos `https://10.10.10.1` en Firefox. Apareció el formulario de acceso y el navegador indicó que había una excepción de seguridad.
+2. En **Más información del sitio → Seguridad** comprobamos que la conexión usaba TLS 1.3 y que el certificado era autofirmado.
+3. En **Ver certificado → Huellas digitales** comparamos los 32 bytes de la huella SHA-256 con los que mostraba la [consola del firewall tras configurar la LAN](../05-lan-dhcp/README.md).
+
+**Resultado.** Las huellas coincidieron por completo. Confirmamos el acceso al formulario HTTPS y la identidad del certificado en esta sesión. Queda iniciar sesión para consultar las concesiones DHCP.
+
 ## Pruebas pendientes
 
 | Prueba | Método | Resultado esperado |
 |---|---|---|
 | Concesión DHCP | Comparar `nmcli device show` con el registro de OPNsense | MAC e IPv4 coincidentes, prefijo /24 y DNS asignado |
-| Administración | Abrir https://10.10.10.1 y contrastar la huella con la consola de ITB-FW01 | Certificado coincidente y panel accesible |
 
 ---
 
