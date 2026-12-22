@@ -69,7 +69,7 @@ En **Autenticación** activamos la creación de un usuario administrador. Esta c
 
 Comprobamos el nombre **ITB-ADMIN01**, la zona **Europe/Madrid**, KDE Plasma y la cuenta local. Verificamos que el destino era `sda` de 50 GiB, el disco virtual creado en el primer paso.
 
-Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema y confirmó que la instalación había finalizado. Tras reiniciar, se inició sesión en KDE Plasma.
+Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema y confirmó que la instalación había finalizado. Tras reiniciar, se inició sesión en KDE Plasma y se verificó la ruta predeterminada vía 10.10.10.1.
 
 ![Inicio de la instalación de paquetes](img/10-instalacion.png)
 
@@ -91,14 +91,22 @@ Tras el reinicio, accedimos con la cuenta local de administración. KDE Plasma c
 
 *Primera sesión gráfica en ITB-ADMIN01.*
 
-## Pruebas pendientes
+## 9. Verificar la dirección y la ruta de salida
 
-Con la estación todavía en modo automático, haremos las pruebas en este orden.
+Primero ejecutamos `ip a` para comprobar si la estación conservaba la dirección observada durante la instalación. La interfaz `enp0s3` estaba activa y mostraba `10.10.10.194/24` con la marca `dynamic`.
+
+Después ejecutamos `ip route` para identificar la puerta de enlace. La red `10.10.10.0/24` aparece directamente conectada a `enp0s3`. Para los demás destinos, la ruta predeterminada recibida por DHCP apunta a `10.10.10.1`, la [interfaz LAN de OPNsense](../05-lan-dhcp/README.md).
+
+![Dirección de enp0s3 y ruta predeterminada en ITB-ADMIN01](img/13-ipv4-rutas.png)
+
+*La línea default via 10.10.10.1 identifica la puerta de enlace. Queda comprobar si responde desde la estación.*
+
+## Pruebas pendientes
 
 | Prueba | Método | Resultado esperado |
 |---|---|---|
+| Acceso a la LAN del firewall | `ping -c 4 10.10.10.1` | Cuatro respuestas |
 | Concesión DHCP | Comparar `nmcli device show` con el registro de OPNsense | MAC e IPv4 coincidentes, prefijo /24 y DNS asignado |
-| Ruta de salida | `ip route` | Ruta predeterminada vía 10.10.10.1 |
 | Administración | Abrir https://10.10.10.1 y contrastar la huella con la consola de ITB-FW01 | Certificado coincidente y panel accesible |
 | Salida IPv4 | `ping -c 4 1.1.1.1` | Cuatro respuestas |
 | Resolución | `getent ahostsv4 example.org` | Al menos una dirección IPv4 |

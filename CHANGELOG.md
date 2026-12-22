@@ -15,4 +15,4 @@
 
 ## Primera estación
 
-- [Estación de administración con openSUSE](06-opensuse/README.md). El instalador mostró 10.10.10.194 y confirmó que la instalación había finalizado. Tras reiniciar, se inició sesión en KDE Plasma.
+- [Estación de administración con openSUSE](06-opensuse/README.md). El instalador mostró 10.10.10.194 y confirmó que la instalación había finalizado. Tras reiniciar, se inició sesión en KDE Plasma y se verificó la ruta predeterminada vía 10.10.10.1.
