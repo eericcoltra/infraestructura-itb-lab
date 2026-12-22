@@ -64,6 +64,20 @@ domain_name = internal
 domain_name_servers = 10.10.10.1
 ~~~
 
-La concesión contiene el dominio anterior, `internal`. Para distinguir una concesión previa al cambio de un ajuste persistente en Dnsmasq, el siguiente paso es reactivar la conexión y comparar el valor de `domain_name`.
+La concesión aún indicaba `internal`. Antes de modificar Dnsmasq, comprobamos si bastaba con reactivar la conexión de la estación.
+
+## 9. Verificar el dominio tras la reconexión
+
+Desde la consola local de ITB-ADMIN01 desconectamos y volvimos a activar la interfaz. Después consultamos únicamente el dominio de búsqueda activo.
+
+~~~bash
+nmcli device disconnect enp0s3
+nmcli device connect enp0s3
+nmcli -g IP4.DOMAIN device show enp0s3
+~~~
+
+![NetworkManager muestra itb.internal después de reactivar enp0s3](img/08-dominio.png)
+
+El dominio de búsqueda pasó de `internal` a `itb.internal` sin modificar el servidor. Queda comprobar la resolución de nombres locales.
 
 [← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
