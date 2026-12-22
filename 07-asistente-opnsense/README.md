@@ -44,6 +44,14 @@ Desde **Services → Dnsmasq DNS & DHCP → Leases** localizamos la entrada de I
 
 ![Concesión dinámica de ITB-ADMIN01 en la LAN de OPNsense](img/06-concesion-dhcp.png)
 
-Dnsmasq registró `10.10.10.194` para la MAC `08:00:27:dc:3a:d3`. Ambos valores coinciden con los de `enp0s3`. El tipo `dynamic` confirma que se trata de una concesión dinámica. Queda comprobar qué servidor DNS utiliza la estación.
+Dnsmasq registró `10.10.10.194` para la MAC `08:00:27:dc:3a:d3`. Ambos valores coinciden con los de `enp0s3`. El tipo `dynamic` confirma que se trata de una concesión dinámica.
+
+## 7. Comprobar el DNS y el dominio de búsqueda
+
+En ITB-ADMIN01 ejecutamos `nmcli device show enp0s3` para comprobar los ajustes de red activos tras completar el asistente.
+
+![NetworkManager muestra 10.10.10.1 como puerta de enlace y DNS, e internal como dominio de búsqueda](img/07-dns.png)
+
+Los campos `IP4.GATEWAY` e `IP4.DNS[1]` apuntan a la LAN de OPNsense (`10.10.10.1`). El dominio de búsqueda de la estación sigue siendo `internal`, mientras que el dominio configurado en el firewall es `itb.internal`. Antes de modificar la conexión, queda comprobar qué dominio anunció el servidor DHCP en la concesión actual.
 
 [← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
