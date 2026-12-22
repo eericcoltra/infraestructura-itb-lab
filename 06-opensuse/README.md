@@ -111,13 +111,30 @@ Ejecutamos `ping -c4 10.10.10.1` desde ITB-ADMIN01 para comprobar si la interfaz
 
 El destino está en la misma subred que la estación. Para comprobar el reenvío de tráfico a través del firewall, la siguiente prueba utilizará una dirección externa.
 
+## 11. Verificar la salida IPv4 desde la estación
+
+Ejecutamos `ping -c4 1.1.1.1` desde ITB-ADMIN01. Al elegir una IP externa comprobamos la salida por la ruta predeterminada sin depender de la resolución de nombres.
+
+~~~text
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=56 time=3.22 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=56 time=3.72 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=56 time=4.07 ms
+64 bytes from 1.1.1.1: icmp_seq=4 ttl=56 time=3.82 ms
+
+--- 1.1.1.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3003ms
+rtt min/avg/max/mdev = 3.219/3.709/4.073/0.310 ms
+~~~
+
+La estación recibió las cuatro respuestas, con un tiempo medio de ida y vuelta de 3,709 ms. La [prueba inicial](../04-conectividad/README.md) se ejecutó en el propio firewall. Esta segunda medición confirma que un cliente de la LAN también alcanza el destino externo.
+
 ## Pruebas pendientes
 
 | Prueba | Método | Resultado esperado |
 |---|---|---|
 | Concesión DHCP | Comparar `nmcli device show` con el registro de OPNsense | MAC e IPv4 coincidentes, prefijo /24 y DNS asignado |
 | Administración | Abrir https://10.10.10.1 y contrastar la huella con la consola de ITB-FW01 | Certificado coincidente y panel accesible |
-| Salida IPv4 | `ping -c 4 1.1.1.1` | Cuatro respuestas |
 | Resolución | `getent ahostsv4 example.org` | Al menos una dirección IPv4 |
 
 ---
