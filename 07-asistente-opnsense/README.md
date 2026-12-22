@@ -88,6 +88,10 @@ Desde ITB-ADMIN01 ejecutamos `getent ahostsv4 ITB-FW01.itb.internal` para compro
 
 Las dos direcciones coinciden con las [interfaces de OPNsense](../05-lan-dhcp/README.md). La LAN utiliza `10.10.10.1` y la WAN virtual utiliza `10.0.2.15`. Las tres filas de cada IP corresponden a distintos tipos de socket.
 
-Para administrar el firewall desde la LAN seguimos usando `https://10.10.10.1`. La consulta con el nombre completo aún no comprueba si el cliente añade el dominio de búsqueda al nombre corto.
+Para administrar el firewall desde la LAN seguimos usando `https://10.10.10.1`.
+
+## 11. Resolver el nombre corto
+
+Repetimos la consulta con `getent ahostsv4 ITB-FW01` para comprobar si la estación podía localizar el firewall sin escribir el dominio. La salida identificó `ITB-FW01.itb.internal` y devolvió las mismas direcciones que la consulta anterior, `10.10.10.1` y `10.0.2.15`. El nombre corto funciona desde ITB-ADMIN01.
 
 [← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
