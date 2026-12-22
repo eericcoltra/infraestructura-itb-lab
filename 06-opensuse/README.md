@@ -154,12 +154,6 @@ Antes de introducir credenciales, comprobamos que el certificado presentado a IT
 
 **Resultado.** Las huellas coincidieron por completo. Confirmamos el acceso al formulario HTTPS y la identidad del certificado en esta sesión. El siguiente paso fue iniciar sesión y revisar los ajustes del firewall.
 
-## Pruebas pendientes
-
-| Prueba | Método | Resultado esperado |
-|---|---|---|
-| Concesión DHCP | Comparar `nmcli device show` con el registro de OPNsense | MAC e IPv4 coincidentes, prefijo /24 y DNS asignado |
-
----
+La [comprobación en Dnsmasq](../07-asistente-opnsense/README.md) confirmó la concesión DHCP de esta estación.
 
 [← Configuración de la LAN y DHCP](../05-lan-dhcp/README.md) · [Índice](../README.md) · [07 · Asistente de OPNsense →](../07-asistente-opnsense/README.md)

@@ -38,6 +38,12 @@ Tras el paso de contraseña de administración, el panel mostró **Finished init
 
 ![Confirmación de OPNsense al finalizar el asistente](img/05-final.png)
 
-Queda contrastar la concesión de ITB-ADMIN01 con el registro del firewall y comprobar si el nombre del cliente se resuelve desde la LAN.
+## 6. Verificar la concesión DHCP de ITB-ADMIN01
+
+Desde **Services → Dnsmasq DNS & DHCP → Leases** localizamos la entrada de ITB-ADMIN01 en la LAN. Comparamos la dirección IPv4 y la MAC con la [salida de ip a en openSUSE](../06-opensuse/README.md) para identificar el adaptador que recibió la concesión.
+
+![Concesión dinámica de ITB-ADMIN01 en la LAN de OPNsense](img/06-concesion-dhcp.png)
+
+Dnsmasq registró `10.10.10.194` para la MAC `08:00:27:dc:3a:d3`. Ambos valores coinciden con los de `enp0s3`. El tipo `dynamic` confirma que se trata de una concesión dinámica. Queda comprobar qué servidor DNS utiliza la estación.
 
 [← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
