@@ -94,4 +94,4 @@ Para administrar el firewall desde la LAN seguimos usando `https://10.10.10.1`.
 
 Repetimos la consulta con `getent ahostsv4 ITB-FW01` para comprobar si la estación podía localizar el firewall sin escribir el dominio. La salida identificó `ITB-FW01.itb.internal` y devolvió las mismas direcciones que la consulta anterior, `10.10.10.1` y `10.0.2.15`. El nombre corto funciona desde ITB-ADMIN01.
 
-[← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
+[← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md) · [08 · Reserva DHCP →](../08-reserva-dhcp/README.md)

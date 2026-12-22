@@ -2,7 +2,7 @@
 
 Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El primer objetivo es administrar un firewall OPNsense desde una estación Linux y comprobar cómo llega el tráfico de la red interna a Internet.
 
-**Último avance** · Completamos el [asistente de OPNsense](07-asistente-opnsense/README.md) desde ITB-ADMIN01. El panel identifica el firewall como ITB-FW01.itb.internal.
+**Último avance** · ITB-ADMIN01 recibió `10.10.10.10/24` tras renovar la [concesión DHCP](08-reserva-dhcp/README.md).
 
 ## Guía de montaje
 
@@ -15,6 +15,7 @@ Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El
 | [05 · Configuración de la LAN y DHCP](05-lan-dhcp/README.md) | Aplicar el plan de direccionamiento y preparar el acceso HTTPS. | Configuración aplicada |
 | [06 · Estación de administración con openSUSE](06-opensuse/README.md) | Conectar ITB-ADMIN01 a la LAN e instalar Leap. | Conectividad y HTTPS verificados |
 | [07 · Asistente de OPNsense](07-asistente-opnsense/README.md) | Revisar WAN, LAN y DNS desde la estación. | Asistente completado |
+| [08 · Reserva DHCP](08-reserva-dhcp/README.md) | Mantener una IP estable para ITB-ADMIN01. | Verificada |
 
 Cada capítulo sigue el orden de trabajo. Las capturas aparecen debajo del paso que documentan.
 

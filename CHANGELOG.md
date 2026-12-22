@@ -20,3 +20,4 @@
 ## Administración web
 
 - Desde ITB-ADMIN01 verificamos la huella del certificado y completamos el [asistente de OPNsense](07-asistente-opnsense/README.md).
+- [Reserva DHCP](08-reserva-dhcp/README.md). Al reconectar enp0s3, ITB-ADMIN01 pasó de 10.10.10.194 a 10.10.10.10/24.
