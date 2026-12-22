@@ -2,7 +2,7 @@
 
 Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El primer objetivo es administrar un firewall OPNsense desde una estación Linux y comprobar cómo llega el tráfico de la red interna a Internet.
 
-**Último avance** · [ITB-ADMIN01](06-opensuse/README.md) completó la instalación de openSUSE Leap 16.1. Durante la instalación recibió la dirección automática `10.10.10.194`. Quedan pendientes el primer arranque y las pruebas desde la estación.
+**Último avance** · [ITB-ADMIN01](06-opensuse/README.md) completó la instalación de openSUSE Leap 16.1. Durante la instalación recibió la dirección automática `10.10.10.194`. Ya se ha iniciado sesión en KDE Plasma. Queda verificar la red desde el sistema instalado.
 
 ## Guía de montaje
 
@@ -13,7 +13,7 @@ Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El
 | [03 · Identificación de WAN y LAN](03-redes/README.md) | Localizar la inversión de interfaces y corregirla por MAC. | Verificada |
 | [04 · Pruebas de conectividad del firewall](04-conectividad/README.md) | Comprobar por separado la salida IPv4 y la resolución DNS. | Verificadas |
 | [05 · Configuración de la LAN y DHCP](05-lan-dhcp/README.md) | Aplicar el plan de direccionamiento y preparar el acceso HTTPS. | Configuración aplicada |
-| [06 · Estación de administración con openSUSE](06-opensuse/README.md) | Conectar ITB-ADMIN01 a la LAN e iniciar la instalación de Leap. | Instalada · arranque pendiente |
+| [06 · Estación de administración con openSUSE](06-opensuse/README.md) | Conectar ITB-ADMIN01 a la LAN e instalar Leap. | Sesión gráfica verificada |
 
 Cada capítulo sigue el orden de trabajo. Las capturas aparecen debajo del paso que documentan.
 

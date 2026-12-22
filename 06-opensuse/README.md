@@ -69,7 +69,7 @@ En **Autenticación** activamos la creación de un usuario administrador. Esta c
 
 Comprobamos el nombre **ITB-ADMIN01**, la zona **Europe/Madrid**, KDE Plasma y la cuenta local. Verificamos que el destino era `sda` de 50 GiB, el disco virtual creado en el primer paso.
 
-Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema y confirmó que la instalación había finalizado.
+Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema y confirmó que la instalación había finalizado. Tras reiniciar, se inició sesión en KDE Plasma.
 
 ![Inicio de la instalación de paquetes](img/10-instalacion.png)
 
@@ -77,15 +77,23 @@ Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema 
 
 ## 7. Confirmar el fin de la instalación
 
-El asistente de Leap 16.1 mostró **Instalación completada** y ofreció reiniciar ITB-ADMIN01. El siguiente paso es comprobar que el sistema arranca desde el disco virtual.
+El asistente de Leap 16.1 mostró **Instalación completada** y ofreció reiniciar ITB-ADMIN01.
 
 ![Instalación completada en ITB-ADMIN01](img/11-instalacion-completada.png)
 
 *Fin de la instalación de openSUSE Leap 16.1.*
 
+## 8. Iniciar sesión en KDE Plasma
+
+Tras el reinicio, accedimos con la cuenta local de administración. KDE Plasma cargó el escritorio y abrió la bienvenida de openSUSE. Esto confirma que la sesión gráfica funciona. La dirección que vimos en el instalador podría haber cambiado, así que la primera comprobación será consultar la configuración de red del sistema instalado.
+
+![Escritorio de ITB-ADMIN01 con la bienvenida de openSUSE](img/12-escritorio.png)
+
+*Primera sesión gráfica en ITB-ADMIN01.*
+
 ## Pruebas pendientes
 
-Primero comprobaremos el arranque desde el VDI sin la ISO. Después, con la estación todavía en modo automático, haremos las pruebas en este orden.
+Con la estación todavía en modo automático, haremos las pruebas en este orden.
 
 | Prueba | Método | Resultado esperado |
 |---|---|---|
