@@ -1,4 +1,4 @@
-﻿# NN · Título de la sesión
+# NN · Título de la sesión
 
 **Fecha y estado** — Indicar si está en curso o verificado.
 

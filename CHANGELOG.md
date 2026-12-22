@@ -15,4 +15,4 @@
 
 ## Primera estación
 
-- [Estación de administración con openSUSE](06-opensuse/README.md). El instalador mostró 10.10.10.194 e inició la instalación de paquetes.
+- [Estación de administración con openSUSE](06-opensuse/README.md). El instalador mostró 10.10.10.194 y confirmó que la instalación había finalizado.

@@ -15,103 +15,81 @@ En VirtualBox configuramos la estación con un único adaptador conectado al mis
 | Disco | VDI de 50 GiB en SATA |
 | Red | Intel PRO/1000 MT Desktop en ITB-SERVIDORES |
 
-<details>
-<summary>Ver captura · Recursos, ISO y adaptador de la estación</summary>
-
 ![Recursos, ISO y adaptador de la estación](img/01-recursos.png)
 
-</details>
+*Recursos, ISO y adaptador de la estación*
 
 ## 2. Arrancar desde la ISO
 
 Seleccionamos **Install Leap 16.1 (x86_64)** para iniciar el instalador.
 
-<details>
-<summary>Ver captura · Opción de instalación en el menú EFI</summary>
-
 ![Opción de instalación en el menú EFI](img/02-arranque.png)
 
-</details>
+*Opción de instalación en el menú EFI*
 
 En el asistente elegimos Leap 16.1 para acceder a las modalidades de instalación.
 
-<details>
-<summary>Ver captura · Selección del producto</summary>
-
 ![Selección del producto](img/03-producto.png)
 
-</details>
+*Selección del producto*
 
 Cambiamos el idioma y el teclado a español. El asistente ofrecía los modos Estándar e Inmutable. Para practicar la gestión directa de paquetes habíamos previsto el modo Estándar.
 
-<details>
-<summary>Ver captura · Modalidades y distribución del teclado</summary>
-
 ![Modalidades y distribución del teclado](img/04-modos.png)
 
-</details>
+*Modalidades y distribución del teclado*
 
 ## 3. Revisar la red antes de instalar
 
 El primer resumen mostró **10.10.10.194** en modo automático. La IP pertenece al rango de la LAN. Dejamos la conexión en automático para poder comprobar la concesión después del arranque. La dirección fija prevista, `10.10.10.10`, sigue pendiente.
 
-<details>
-<summary>Ver captura · Primera IPv4 observada y disco sda de 50 GiB</summary>
 
-
-</details>
+*Primera IPv4 observada y disco sda de 50 GiB*
 
 ## 4. Preparar el escritorio
 
 El perfil inicial ocupaba 2,14 GiB y no incluía escritorio. Abrimos **Software → Seleccione un escritorio** para poder trabajar con el navegador y la terminal en la misma sesión.
 
-<details>
-<summary>Ver captura · Selección inicial de software sin escritorio</summary>
-
 ![Selección inicial de software sin escritorio](img/06-software.png)
 
-</details>
+*Selección inicial de software sin escritorio*
 
 Elegimos **KDE Applications and Plasma Desktop**. El resumen final confirmó la selección y elevó la estimación de espacio a 6,23 GiB.
 
-<details>
-<summary>Ver captura · Opciones de escritorio disponibles</summary>
-
 ![Opciones de escritorio disponibles](img/07-escritorios.png)
 
-</details>
+*Opciones de escritorio disponibles*
 
 ## 5. Configurar la administración local
 
 En **Autenticación** activamos la creación de un usuario administrador. Esta cuenta permite iniciar sesión y ejecutar tareas administrativas con `sudo`. La captura recoge el estado previo a introducir las credenciales.
 
-<details>
-<summary>Ver captura · Opciones de autenticación antes de crear la cuenta</summary>
-
 ![Opciones de autenticación antes de crear la cuenta](img/08-autenticacion.png)
 
-</details>
+*Opciones de autenticación antes de crear la cuenta*
 
 ## 6. Revisar el destino e iniciar la instalación
 
 Comprobamos el nombre **ITB-ADMIN01**, la zona **Europe/Madrid**, KDE Plasma y la cuenta local. Verificamos que el destino era `sda` de 50 GiB, el disco virtual creado en el primer paso.
 
-<details>
-<summary>Ver captura · Resumen definitivo antes de instalar</summary>
 
+*Resumen definitivo antes de instalar*
 
-</details>
-
-Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema e inició la instalación de paquetes. Este es el último estado registrado.
-
-<details>
-<summary>Ver captura · Inicio de la instalación de paquetes</summary>
+Pulsamos **Instalar ahora**. El asistente completó la preparación del sistema y confirmó que la instalación había finalizado.
 
 ![Inicio de la instalación de paquetes](img/10-instalacion.png)
 
-</details>
+*Inicio de la instalación de paquetes*
 
-## Pendiente tras la instalación
+## 7. Confirmar el fin de la instalación
+
+El asistente de Leap 16.1 mostró **Instalación completada** y ofreció reiniciar ITB-ADMIN01. El siguiente paso es comprobar que el sistema arranca desde el disco virtual.
+
+![Instalación completada en ITB-ADMIN01](img/11-instalacion-completada.png)
+
+*Fin de la instalación de openSUSE Leap 16.1.*
+
+## Pruebas pendientes
 
 Primero comprobaremos el arranque desde el VDI sin la ISO. Después, con la estación todavía en modo automático, haremos las pruebas en este orden.
 

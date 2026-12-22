@@ -12,23 +12,17 @@ Ejecutamos `ping -c4 1.1.1.1`. Recibimos las cuatro respuestas, con un 0 % de p�
 |---|---|---|---|
 | 3,095 ms | 3,288 ms | 3,419 ms | 0,127 ms |
 
-<details>
-<summary>Ver captura · Cuatro respuestas ICMP desde 1.1.1.1</summary>
-
 ![Cuatro respuestas ICMP desde 1.1.1.1](img/01-ping-ipv4.png)
 
-</details>
+*Cuatro respuestas ICMP desde 1.1.1.1*
 
 ## 2. Consultar el resolvedor local
 
 Ejecutamos `drill example.org`. El servidor local `127.0.0.1` respondió con `NOERROR` y dos registros A, `104.20.26.136` y `172.66.157.237`. La primera consulta tardó 676 ms.
 
-<details>
-<summary>Ver captura · Respuesta DNS inicial y servidor consultado</summary>
-
 ![Respuesta DNS inicial y servidor consultado](img/02-consulta-dns.png)
 
-</details>
+*Respuesta DNS inicial y servidor consultado*
 
 ## 3. Comparar las consultas repetidas
 
@@ -40,12 +34,9 @@ Repetimos el mismo comando dos veces para comprobar si se reutilizaba la respues
 | 10:43:49 | 151 s | 0 ms |
 | 10:44:06 | 134 s | 0 ms |
 
-<details>
-<summary>Ver captura · TTL y latencia de las dos repeticiones</summary>
-
 ![TTL y latencia de las dos repeticiones](img/03-cache-dns.png)
 
-</details>
+*TTL y latencia de las dos repeticiones*
 
 Entre las dos últimas consultas pasaron 17 segundos y el TTL disminuyó otros 17. El resultado es compatible con una respuesta en caché. Los 0 ms reflejan la precisión de la medición.
 
