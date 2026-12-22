@@ -17,6 +17,7 @@
 *.p12
 *.pfx
 config.xml
+config-*.xml
 *.backup
 *.rsc
 # Archivos del sistema

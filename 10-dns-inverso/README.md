@@ -45,3 +45,5 @@ nslookup 10.10.10.10 10.10.10.1
 La respuesta fue `ITB-ADMIN01.itb.internal`. La consulta inversa de la IP reservada devolvió el mismo nombre que habíamos usado en la consulta directa.
 
 ![Respuesta PTR correcta desde openSUSE](capturas/despues.png)
+
+[11 · Copia de OPNsense →](../11-backup-opnsense/README.md)

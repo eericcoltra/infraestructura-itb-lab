@@ -23,3 +23,4 @@
 - [Reserva DHCP](08-reserva-dhcp/README.md). Al reconectar enp0s3, ITB-ADMIN01 pasó de 10.10.10.194 a 10.10.10.10/24.
 - [Diagnóstico DNS](09-diagnostico-dns/README.md). Limpiamos la entrada antigua de Unbound y verificamos la IP reservada desde openSUSE.
 - [DNS inverso](10-dns-inverso/README.md). Configuramos el reenvío de la zona inversa en Unbound y verificamos el registro PTR de ITB-ADMIN01 desde openSUSE.
+- [Copia de OPNsense](11-backup-opnsense/README.md). Exportamos la configuración de ITB-FW01 con cifrado y sin estadísticas RRD.

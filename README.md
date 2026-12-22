@@ -2,7 +2,7 @@
 
 Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El primer objetivo es administrar un firewall OPNsense desde una estación Linux y comprobar cómo llega el tráfico de la red interna a Internet.
 
-**Último avance** · Verificamos la [resolución DNS inversa](10-dns-inverso/README.md) desde openSUSE. Al consultar `10.10.10.10`, OPNsense devuelve `ITB-ADMIN01.itb.internal`.
+**Último avance** · Descargamos una [copia de la configuración de OPNsense](11-backup-opnsense/README.md) con el cifrado activado tras verificar DHCP y DNS.
 
 ## Guía de montaje
 
@@ -18,6 +18,7 @@ Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El
 | [08 · Reserva DHCP](08-reserva-dhcp/README.md) | Mantener una IP estable para ITB-ADMIN01. | Verificada |
 | [09 · Diagnóstico DNS](09-diagnostico-dns/README.md) | Localizar una respuesta antigua en la caché de Unbound. | Resuelta |
 | [10 · DNS inverso](10-dns-inverso/README.md) | Reenviar la zona inversa de la LAN a Dnsmasq. | Verificado |
+| [11 · Copia de OPNsense](11-backup-opnsense/README.md) | Conservar la configuración de ITB-FW01 antes de ampliar la red. | Descargada |
 
 Cada capítulo sigue el orden de trabajo. Las capturas aparecen debajo del paso que documentan.
 
