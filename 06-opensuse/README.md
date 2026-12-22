@@ -129,13 +129,27 @@ rtt min/avg/max/mdev = 3.219/3.709/4.073/0.310 ms
 
 La estación recibió las cuatro respuestas, con un tiempo medio de ida y vuelta de 3,709 ms. La [prueba inicial](../04-conectividad/README.md) se ejecutó en el propio firewall. Esta segunda medición confirma que un cliente de la LAN también alcanza el destino externo.
 
+## 12. Comprobar la resolución de nombres
+
+Después de alcanzar una IP externa, ejecutamos `getent ahostsv4 example.org` para comprobar si openSUSE podía obtener direcciones IPv4 a partir de un nombre.
+
+~~~text
+104.20.26.136   STREAM example.org
+104.20.26.136   DGRAM
+104.20.26.136   RAW
+172.66.157.237  STREAM
+172.66.157.237  DGRAM
+172.66.157.237  RAW
+~~~
+
+Las seis líneas corresponden a **dos direcciones IPv4**. Cada una aparece para tres tipos de socket. Ambas coinciden con los [registros A obtenidos desde OPNsense](../04-conectividad/README.md). La consulta confirma que la estación resuelve el nombre, aunque la salida de `getent` no identifica el servidor DNS utilizado.
+
 ## Pruebas pendientes
 
 | Prueba | Método | Resultado esperado |
 |---|---|---|
 | Concesión DHCP | Comparar `nmcli device show` con el registro de OPNsense | MAC e IPv4 coincidentes, prefijo /24 y DNS asignado |
 | Administración | Abrir https://10.10.10.1 y contrastar la huella con la consola de ITB-FW01 | Certificado coincidente y panel accesible |
-| Resolución | `getent ahostsv4 example.org` | Al menos una dirección IPv4 |
 
 ---
 
