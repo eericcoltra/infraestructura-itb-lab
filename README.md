@@ -2,7 +2,7 @@
 
 Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El primer objetivo es administrar un firewall OPNsense desde una estación Linux y comprobar cómo llega el tráfico de la red interna a Internet.
 
-**Último avance** · ITB-ADMIN01 recibió `10.10.10.10/24` tras renovar la [concesión DHCP](08-reserva-dhcp/README.md).
+**Último avance** · [Resolvimos una incidencia DNS](09-diagnostico-dns/README.md) tras cambiar la reserva DHCP. Unbound y openSUSE ya devuelven `10.10.10.10` para ITB-ADMIN01.
 
 ## Guía de montaje
 
@@ -16,6 +16,7 @@ Laboratorio de ASIR en VirtualBox inspirado en la red de un centro educativo. El
 | [06 · Estación de administración con openSUSE](06-opensuse/README.md) | Conectar ITB-ADMIN01 a la LAN e instalar Leap. | Conectividad y HTTPS verificados |
 | [07 · Asistente de OPNsense](07-asistente-opnsense/README.md) | Revisar WAN, LAN y DNS desde la estación. | Asistente completado |
 | [08 · Reserva DHCP](08-reserva-dhcp/README.md) | Mantener una IP estable para ITB-ADMIN01. | Verificada |
+| [09 · Diagnóstico DNS](09-diagnostico-dns/README.md) | Localizar una respuesta antigua en la caché de Unbound. | Resuelta |
 
 Cada capítulo sigue el orden de trabajo. Las capturas aparecen debajo del paso que documentan.
 

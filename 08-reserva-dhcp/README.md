@@ -33,3 +33,5 @@ ip -4 a
 La interfaz `enp0s3` recibió **10.10.10.10/24**. La marca `dynamic` es normal porque openSUSE sigue obteniendo la dirección por DHCP. La reserva se gestiona en OPNsense.
 
 ![Dirección reservada en la interfaz enp0s3](capturas/direccion.png)
+
+[09 · Diagnóstico DNS →](../09-diagnostico-dns/README.md)
