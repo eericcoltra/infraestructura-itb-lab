@@ -1,18 +1,18 @@
 # Historial del laboratorio
 
-[Portada](README.md)
+[Volver al índice](README.md)
 
-## LAN y estación de administración
+## Diseño e instalación
 
-- [ITB-FW01](04-firewall/opnsense/05-lan.md) cambió de 192.168.1.1/24 a 10.10.10.1/24 en em1. El rango DHCP abarca desde 10.10.10.100 hasta 10.10.10.199.
-- [ITB-ADMIN01](02-virtualizacion/README.md) inició la instalación de openSUSE Leap 16.1 con KDE Plasma. El instalador mostró 10.10.10.194 en la red interna ITB-SERVIDORES.
+- [Diseño de la red](01-arquitectura/README.md). Se definieron el segmento ITB-SERVIDORES y la salida mediante NAT de VirtualBox.
+- [Instalación de OPNsense](02-opnsense/README.md). ITB-FW01 arrancó desde un disco ZFS de 40 GiB.
 
-## Puesta en servicio del firewall
+## Puesta en servicio
 
-- Se instaló OPNsense sobre ZFS en un disco virtual de 40 GiB.
-- La [comparación de las direcciones MAC](04-firewall/opnsense/03-interfaces.md) permitió corregir la asignación de WAN y LAN. La WAN obtuvo 10.0.2.15/24 por DHCP.
-- Las [pruebas desde el firewall](04-firewall/opnsense/04-conectividad.md) registraron cuatro respuestas ICMP de cuatro solicitudes y dos registros A para example.org.
+- [Identificación de WAN y LAN](03-redes/README.md). La comparación de MAC permitió corregir la inversión de las interfaces. La WAN obtuvo 10.0.2.15/24.
+- [Pruebas de conectividad del firewall](04-conectividad/README.md). Se recibieron cuatro respuestas ICMP y dos registros A para example.org.
+- [Configuración de la LAN y DHCP](05-lan-dhcp/README.md). La LAN pasó de 192.168.1.1/24 a 10.10.10.1/24. Se configuraron 100 direcciones dinámicas.
 
-## Diseño inicial
+## Primera estación
 
-Se definieron la [topología de red](01-arquitectura/README.md), el segmento interno ITB-SERVIDORES y la salida por NAT de VirtualBox.
+- [Estación de administración con openSUSE](06-opensuse/README.md). El instalador mostró 10.10.10.194 e inició la instalación de paquetes.
