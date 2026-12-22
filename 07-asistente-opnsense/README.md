@@ -52,6 +52,18 @@ En ITB-ADMIN01 ejecutamos `nmcli device show enp0s3` para comprobar los ajustes 
 
 ![NetworkManager muestra 10.10.10.1 como puerta de enlace y DNS, e internal como dominio de búsqueda](img/07-dns.png)
 
-Los campos `IP4.GATEWAY` e `IP4.DNS[1]` apuntan a la LAN de OPNsense (`10.10.10.1`). El dominio de búsqueda de la estación sigue siendo `internal`, mientras que el dominio configurado en el firewall es `itb.internal`. Antes de modificar la conexión, queda comprobar qué dominio anunció el servidor DHCP en la concesión actual.
+Los campos `IP4.GATEWAY` e `IP4.DNS[1]` apuntan a la LAN de OPNsense (`10.10.10.1`). El dominio de búsqueda de la estación sigue siendo `internal`, mientras que el dominio configurado en el firewall es `itb.internal`.
+
+## 8. Revisar las opciones de la concesión DHCP
+
+Ejecutamos `nmcli -f DHCP4 device show enp0s3` para identificar el servidor que entregó la concesión y el dominio recibido por la estación.
+
+~~~text
+dhcp_server_identifier = 10.10.10.1
+domain_name = internal
+domain_name_servers = 10.10.10.1
+~~~
+
+La concesión contiene el dominio anterior, `internal`. Para distinguir una concesión previa al cambio de un ajuste persistente en Dnsmasq, el siguiente paso es reactivar la conexión y comparar el valor de `domain_name`.
 
 [← 06 · Estación de administración](../06-opensuse/README.md) · [Índice](../README.md) · [Historial](../CHANGELOG.md)
